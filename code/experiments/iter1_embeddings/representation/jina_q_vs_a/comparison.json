@@ -1,0 +1,101 @@
+{
+  "k_values": [
+    1,
+    3,
+    5
+  ],
+  "corpus_csv": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/eda/processed/windenergie_cleaned.csv",
+  "cached_queries": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/iter1_embeddings/models/jina_v4_embeddings.json",
+  "n_corpus": 1561,
+  "n_queries_exact": 66,
+  "n_queries_paraphrase": 66,
+  "embed_elapsed_s": 170.1,
+  "protocol": {
+    "index": "FAISS IndexFlatIP",
+    "retrieval": "dense-only",
+    "hit_detection": "source_idx via corpus row mapping",
+    "qa_separate_hit": "unique source_idx at k"
+  },
+  "models": {
+    "qa_concat": {
+      "label": "jina-v4 Q+A concat",
+      "params": "3.8B",
+      "hit_rate_exact": {
+        "1": 0.9393939393939394,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.5909090909090909,
+        "3": 0.7424242424242424,
+        "5": 0.8333333333333334
+      },
+      "corpus_dim": 2048,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "question_only": {
+      "label": "jina-v4 question only",
+      "params": "3.8B",
+      "hit_rate_exact": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.7424242424242424,
+        "3": 0.803030303030303,
+        "5": 0.8181818181818182
+      },
+      "corpus_dim": 2048,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "answer_only": {
+      "label": "jina-v4 answer only",
+      "params": "3.8B",
+      "hit_rate_exact": {
+        "1": 0.3181818181818182,
+        "3": 0.4696969696969697,
+        "5": 0.5303030303030303
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.22727272727272727,
+        "3": 0.3787878787878788,
+        "5": 0.42424242424242425
+      },
+      "corpus_dim": 2048,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "qa_separate": {
+      "label": "jina-v4 Q and A separate",
+      "params": "3.8B",
+      "hit_rate_exact": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.6363636363636364,
+        "3": 0.7424242424242424,
+        "5": 0.803030303030303
+      },
+      "corpus_dim": 2048,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.2,
+      "status": "ok"
+    }
+  }
+}

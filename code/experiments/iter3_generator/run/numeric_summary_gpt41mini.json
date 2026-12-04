@@ -1,0 +1,176 @@
+{
+  "eval_gpt41mini_exact": {
+    "run_id": "eval_gpt41mini_exact",
+    "generator": "gpt41mini",
+    "query_type": "exact",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 0,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9659090909090909,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9489707682889501,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.35232405319191773,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.21573018175625128,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8503672825210892,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 47.86788959828238,
+        "failure_reasons": {}
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.0,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 27,
+      "share_noncommittal_zeros": 0.4090909090909091,
+      "average_excluding_noncommittal_zeros": 0.5962407054017069
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 0,
+      "fallback_rate": 0.0,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 0
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  },
+  "eval_gpt41mini_paraphrase": {
+    "run_id": "eval_gpt41mini_paraphrase",
+    "generator": "gpt41mini",
+    "query_type": "paraphrase",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 0,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.7424242424242424,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8787878787878788,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8106060606060606,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9021530757475733,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.40137960977522646,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.23167149056477118,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8228881972935402,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 46.21011119932968,
+        "failure_reasons": {}
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.0,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 21,
+      "share_noncommittal_zeros": 0.3181818181818182,
+      "average_excluding_noncommittal_zeros": 0.5886900943369988
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 0,
+      "fallback_rate": 0.0,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 0
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  }
+}

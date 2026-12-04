@@ -1,0 +1,13 @@
+{
+  "platform": "opensearch_ef500",
+  "strategy": "rewrite_hybrid_question",
+  "query_type": "paraphrase",
+  "n_queries": 66,
+  "ef_search": 500,
+  "hr_at_1": 0.3181818181818182,
+  "avg_context_tokens_at_1": 178.3030303030303,
+  "hr_at_3": 0.5,
+  "avg_context_tokens_at_3": 539.7272727272727,
+  "hr_at_5": 0.6060606060606061,
+  "avg_context_tokens_at_5": 910.1363636363636
+}

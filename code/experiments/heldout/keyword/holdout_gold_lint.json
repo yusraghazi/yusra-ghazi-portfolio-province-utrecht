@@ -1,0 +1,10 @@
+{
+  "n": 235,
+  "n_scored": 227,
+  "text": "holdout gold Antwoord (onbewerkte FAQ, zelfde 235 als eval_gpt4o_rag_*)",
+  "holdout_gold_lint": {
+    "lint_score_avg": 53.150813077947426,
+    "lint_level_avg": 3.0088105726872247,
+    "n_level_2_b1": 47
+  }
+}

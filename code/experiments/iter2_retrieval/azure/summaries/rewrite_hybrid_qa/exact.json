@@ -1,0 +1,12 @@
+{
+  "platform": "azure",
+  "strategy": "rewrite_hybrid_qa",
+  "query_type": "exact",
+  "n_queries": 66,
+  "hr_at_1": 0.5151515151515151,
+  "avg_context_tokens_at_1": 200.07575757575756,
+  "hr_at_3": 0.6060606060606061,
+  "avg_context_tokens_at_3": 623.0454545454545,
+  "hr_at_5": 0.6212121212121212,
+  "avg_context_tokens_at_5": 962.3636363636364
+}

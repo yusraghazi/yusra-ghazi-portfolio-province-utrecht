@@ -1,0 +1,1647 @@
+[
+  {
+    "row_index": 0,
+    "source_idx": 457,
+    "lint_score": 50.921043575170316,
+    "lint_level": 3,
+    "n_chars": 611
+  },
+  {
+    "row_index": 1,
+    "source_idx": 1430,
+    "lint_score": 45.33516232649337,
+    "lint_level": 2,
+    "n_chars": 661
+  },
+  {
+    "row_index": 2,
+    "source_idx": 748,
+    "lint_score": 46.247204500288596,
+    "lint_level": 3,
+    "n_chars": 208
+  },
+  {
+    "row_index": 3,
+    "source_idx": 1212,
+    "lint_score": 54.24734583209478,
+    "lint_level": 3,
+    "n_chars": 142
+  },
+  {
+    "row_index": 4,
+    "source_idx": 534,
+    "lint_score": 46.64655172423382,
+    "lint_level": 3,
+    "n_chars": 160
+  },
+  {
+    "row_index": 5,
+    "source_idx": 1026,
+    "lint_score": 61.0174836216782,
+    "lint_level": 4,
+    "n_chars": 112
+  },
+  {
+    "row_index": 6,
+    "source_idx": 690,
+    "lint_score": 22.459856231738783,
+    "lint_level": 1,
+    "n_chars": 36
+  },
+  {
+    "row_index": 7,
+    "source_idx": 1533,
+    "lint_score": 42.365034091784395,
+    "lint_level": 2,
+    "n_chars": 128
+  },
+  {
+    "row_index": 8,
+    "source_idx": 1460,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 3
+  },
+  {
+    "row_index": 9,
+    "source_idx": 719,
+    "lint_score": 49.38014986343826,
+    "lint_level": 3,
+    "n_chars": 491
+  },
+  {
+    "row_index": 10,
+    "source_idx": 243,
+    "lint_score": 67.33136243771054,
+    "lint_level": 4,
+    "n_chars": 326
+  },
+  {
+    "row_index": 11,
+    "source_idx": 740,
+    "lint_score": 39.474292307252284,
+    "lint_level": 2,
+    "n_chars": 78
+  },
+  {
+    "row_index": 12,
+    "source_idx": 1168,
+    "lint_score": 57.5683699100354,
+    "lint_level": 3,
+    "n_chars": 377
+  },
+  {
+    "row_index": 13,
+    "source_idx": 787,
+    "lint_score": 49.7131566546363,
+    "lint_level": 3,
+    "n_chars": 540
+  },
+  {
+    "row_index": 14,
+    "source_idx": 448,
+    "lint_score": 41.92033177393077,
+    "lint_level": 2,
+    "n_chars": 113
+  },
+  {
+    "row_index": 15,
+    "source_idx": 1499,
+    "lint_score": 55.07088047806624,
+    "lint_level": 3,
+    "n_chars": 272
+  },
+  {
+    "row_index": 16,
+    "source_idx": 1292,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 26
+  },
+  {
+    "row_index": 17,
+    "source_idx": 482,
+    "lint_score": 69.65621136856782,
+    "lint_level": 4,
+    "n_chars": 235
+  },
+  {
+    "row_index": 18,
+    "source_idx": 483,
+    "lint_score": 50.68602181575299,
+    "lint_level": 3,
+    "n_chars": 123
+  },
+  {
+    "row_index": 19,
+    "source_idx": 1229,
+    "lint_score": 56.66948882974708,
+    "lint_level": 3,
+    "n_chars": 313
+  },
+  {
+    "row_index": 20,
+    "source_idx": 722,
+    "lint_score": 70.43231186586328,
+    "lint_level": 4,
+    "n_chars": 345
+  },
+  {
+    "row_index": 21,
+    "source_idx": 736,
+    "lint_score": 48.422163780770795,
+    "lint_level": 3,
+    "n_chars": 586
+  },
+  {
+    "row_index": 22,
+    "source_idx": 601,
+    "lint_score": 60.299135808553984,
+    "lint_level": 4,
+    "n_chars": 36
+  },
+  {
+    "row_index": 23,
+    "source_idx": 709,
+    "lint_score": 59.35372449934144,
+    "lint_level": 4,
+    "n_chars": 80
+  },
+  {
+    "row_index": 24,
+    "source_idx": 1404,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 45
+  },
+  {
+    "row_index": 25,
+    "source_idx": 1551,
+    "lint_score": 60.62323645587647,
+    "lint_level": 4,
+    "n_chars": 307
+  },
+  {
+    "row_index": 26,
+    "source_idx": 147,
+    "lint_score": 41.006175110976336,
+    "lint_level": 2,
+    "n_chars": 202
+  },
+  {
+    "row_index": 27,
+    "source_idx": 1345,
+    "lint_score": 37.79411662477211,
+    "lint_level": 2,
+    "n_chars": 61
+  },
+  {
+    "row_index": 28,
+    "source_idx": 345,
+    "lint_score": 44.279097243959896,
+    "lint_level": 2,
+    "n_chars": 181
+  },
+  {
+    "row_index": 29,
+    "source_idx": 516,
+    "lint_score": 57.96525852540772,
+    "lint_level": 3,
+    "n_chars": 770
+  },
+  {
+    "row_index": 30,
+    "source_idx": 775,
+    "lint_score": 64.0561676119857,
+    "lint_level": 4,
+    "n_chars": 190
+  },
+  {
+    "row_index": 31,
+    "source_idx": 231,
+    "lint_score": 84.80987694466282,
+    "lint_level": 4,
+    "n_chars": 469
+  },
+  {
+    "row_index": 32,
+    "source_idx": 154,
+    "lint_score": 47.186997665307814,
+    "lint_level": 3,
+    "n_chars": 156
+  },
+  {
+    "row_index": 33,
+    "source_idx": 1015,
+    "lint_score": 51.62712826240728,
+    "lint_level": 3,
+    "n_chars": 199
+  },
+  {
+    "row_index": 34,
+    "source_idx": 921,
+    "lint_score": 30.386066305715858,
+    "lint_level": 1,
+    "n_chars": 231
+  },
+  {
+    "row_index": 35,
+    "source_idx": 219,
+    "lint_score": 53.01351553946168,
+    "lint_level": 3,
+    "n_chars": 363
+  },
+  {
+    "row_index": 36,
+    "source_idx": 300,
+    "lint_score": 56.02390555680262,
+    "lint_level": 3,
+    "n_chars": 412
+  },
+  {
+    "row_index": 37,
+    "source_idx": 75,
+    "lint_score": 71.63025099124528,
+    "lint_level": 4,
+    "n_chars": 598
+  },
+  {
+    "row_index": 38,
+    "source_idx": 679,
+    "lint_score": 45.89156842531671,
+    "lint_level": 2,
+    "n_chars": 201
+  },
+  {
+    "row_index": 39,
+    "source_idx": 182,
+    "lint_score": 68.16195868653116,
+    "lint_level": 4,
+    "n_chars": 409
+  },
+  {
+    "row_index": 40,
+    "source_idx": 953,
+    "lint_score": 58.88503316327581,
+    "lint_level": 4,
+    "n_chars": 1090
+  },
+  {
+    "row_index": 41,
+    "source_idx": 242,
+    "lint_score": 50.994123602511955,
+    "lint_level": 3,
+    "n_chars": 188
+  },
+  {
+    "row_index": 42,
+    "source_idx": 967,
+    "lint_score": 57.38824891157006,
+    "lint_level": 3,
+    "n_chars": 210
+  },
+  {
+    "row_index": 43,
+    "source_idx": 894,
+    "lint_score": 39.24760529682709,
+    "lint_level": 2,
+    "n_chars": 136
+  },
+  {
+    "row_index": 44,
+    "source_idx": 491,
+    "lint_score": 45.75320097878529,
+    "lint_level": 2,
+    "n_chars": 681
+  },
+  {
+    "row_index": 45,
+    "source_idx": 1434,
+    "lint_score": 27.062708636214822,
+    "lint_level": 1,
+    "n_chars": 114
+  },
+  {
+    "row_index": 46,
+    "source_idx": 874,
+    "lint_score": 38.839053297759925,
+    "lint_level": 2,
+    "n_chars": 206
+  },
+  {
+    "row_index": 47,
+    "source_idx": 715,
+    "lint_score": 55.21502337423035,
+    "lint_level": 3,
+    "n_chars": 445
+  },
+  {
+    "row_index": 48,
+    "source_idx": 81,
+    "lint_score": 56.431295952286476,
+    "lint_level": 3,
+    "n_chars": 362
+  },
+  {
+    "row_index": 49,
+    "source_idx": 590,
+    "lint_score": 57.25649620185993,
+    "lint_level": 3,
+    "n_chars": 494
+  },
+  {
+    "row_index": 50,
+    "source_idx": 701,
+    "lint_score": 54.57247386834003,
+    "lint_level": 3,
+    "n_chars": 185
+  },
+  {
+    "row_index": 51,
+    "source_idx": 1342,
+    "lint_score": 57.284939338382145,
+    "lint_level": 3,
+    "n_chars": 115
+  },
+  {
+    "row_index": 52,
+    "source_idx": 1126,
+    "lint_score": 59.78556173157868,
+    "lint_level": 4,
+    "n_chars": 472
+  },
+  {
+    "row_index": 53,
+    "source_idx": 1050,
+    "lint_score": 59.263257750086126,
+    "lint_level": 4,
+    "n_chars": 375
+  },
+  {
+    "row_index": 54,
+    "source_idx": 6,
+    "lint_score": 64.44154997333668,
+    "lint_level": 4,
+    "n_chars": 404
+  },
+  {
+    "row_index": 55,
+    "source_idx": 1433,
+    "lint_score": 56.44615914730572,
+    "lint_level": 3,
+    "n_chars": 157
+  },
+  {
+    "row_index": 56,
+    "source_idx": 847,
+    "lint_score": 64.70307252582273,
+    "lint_level": 4,
+    "n_chars": 290
+  },
+  {
+    "row_index": 57,
+    "source_idx": 1115,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 13
+  },
+  {
+    "row_index": 58,
+    "source_idx": 1543,
+    "lint_score": 52.6910033762379,
+    "lint_level": 3,
+    "n_chars": 279
+  },
+  {
+    "row_index": 59,
+    "source_idx": 971,
+    "lint_score": 37.85623922883223,
+    "lint_level": 2,
+    "n_chars": 176
+  },
+  {
+    "row_index": 60,
+    "source_idx": 707,
+    "lint_score": 50.16343022176255,
+    "lint_level": 3,
+    "n_chars": 94
+  },
+  {
+    "row_index": 61,
+    "source_idx": 1276,
+    "lint_score": 44.529597486544304,
+    "lint_level": 2,
+    "n_chars": 295
+  },
+  {
+    "row_index": 62,
+    "source_idx": 569,
+    "lint_score": 42.87128565367156,
+    "lint_level": 2,
+    "n_chars": 75
+  },
+  {
+    "row_index": 63,
+    "source_idx": 470,
+    "lint_score": 51.31025523027215,
+    "lint_level": 3,
+    "n_chars": 345
+  },
+  {
+    "row_index": 64,
+    "source_idx": 105,
+    "lint_score": 61.34473145648409,
+    "lint_level": 4,
+    "n_chars": 31
+  },
+  {
+    "row_index": 65,
+    "source_idx": 28,
+    "lint_score": 70.07336329006232,
+    "lint_level": 4,
+    "n_chars": 509
+  },
+  {
+    "row_index": 66,
+    "source_idx": 1327,
+    "lint_score": 60.175306772772764,
+    "lint_level": 4,
+    "n_chars": 676
+  },
+  {
+    "row_index": 67,
+    "source_idx": 884,
+    "lint_score": 42.756506206102806,
+    "lint_level": 2,
+    "n_chars": 393
+  },
+  {
+    "row_index": 68,
+    "source_idx": 79,
+    "lint_score": 61.04317115427527,
+    "lint_level": 4,
+    "n_chars": 446
+  },
+  {
+    "row_index": 69,
+    "source_idx": 1384,
+    "lint_score": 53.21941742311244,
+    "lint_level": 3,
+    "n_chars": 1113
+  },
+  {
+    "row_index": 70,
+    "source_idx": 20,
+    "lint_score": 58.08074542739434,
+    "lint_level": 4,
+    "n_chars": 501
+  },
+  {
+    "row_index": 71,
+    "source_idx": 1102,
+    "lint_score": 71.97729139152834,
+    "lint_level": 4,
+    "n_chars": 463
+  },
+  {
+    "row_index": 72,
+    "source_idx": 334,
+    "lint_score": 41.25836553846277,
+    "lint_level": 2,
+    "n_chars": 175
+  },
+  {
+    "row_index": 73,
+    "source_idx": 550,
+    "lint_score": 57.86573225537653,
+    "lint_level": 3,
+    "n_chars": 363
+  },
+  {
+    "row_index": 74,
+    "source_idx": 1388,
+    "lint_score": 44.39488253028776,
+    "lint_level": 2,
+    "n_chars": 145
+  },
+  {
+    "row_index": 75,
+    "source_idx": 288,
+    "lint_score": 54.11592892472939,
+    "lint_level": 3,
+    "n_chars": 88
+  },
+  {
+    "row_index": 76,
+    "source_idx": 313,
+    "lint_score": 58.5434673480747,
+    "lint_level": 4,
+    "n_chars": 573
+  },
+  {
+    "row_index": 77,
+    "source_idx": 436,
+    "lint_score": 49.48379651318382,
+    "lint_level": 3,
+    "n_chars": 144
+  },
+  {
+    "row_index": 78,
+    "source_idx": 1364,
+    "lint_score": 68.571641740726,
+    "lint_level": 4,
+    "n_chars": 336
+  },
+  {
+    "row_index": 79,
+    "source_idx": 158,
+    "lint_score": 62.38283953418154,
+    "lint_level": 4,
+    "n_chars": 1000
+  },
+  {
+    "row_index": 80,
+    "source_idx": 140,
+    "lint_score": 42.76145316542575,
+    "lint_level": 2,
+    "n_chars": 323
+  },
+  {
+    "row_index": 81,
+    "source_idx": 1081,
+    "lint_score": 53.00824160704437,
+    "lint_level": 3,
+    "n_chars": 298
+  },
+  {
+    "row_index": 82,
+    "source_idx": 214,
+    "lint_score": 33.661111615511345,
+    "lint_level": 1,
+    "n_chars": 389
+  },
+  {
+    "row_index": 83,
+    "source_idx": 589,
+    "lint_score": 70.37666988092421,
+    "lint_level": 4,
+    "n_chars": 208
+  },
+  {
+    "row_index": 84,
+    "source_idx": 836,
+    "lint_score": 47.50141888567157,
+    "lint_level": 3,
+    "n_chars": 376
+  },
+  {
+    "row_index": 85,
+    "source_idx": 807,
+    "lint_score": 71.61909123787864,
+    "lint_level": 4,
+    "n_chars": 348
+  },
+  {
+    "row_index": 86,
+    "source_idx": 1278,
+    "lint_score": 52.00839081033381,
+    "lint_level": 3,
+    "n_chars": 443
+  },
+  {
+    "row_index": 87,
+    "source_idx": 1381,
+    "lint_score": 65.28982457239772,
+    "lint_level": 4,
+    "n_chars": 346
+  },
+  {
+    "row_index": 88,
+    "source_idx": 414,
+    "lint_score": 45.39785829095276,
+    "lint_level": 2,
+    "n_chars": 351
+  },
+  {
+    "row_index": 89,
+    "source_idx": 760,
+    "lint_score": 45.02489667215866,
+    "lint_level": 2,
+    "n_chars": 369
+  },
+  {
+    "row_index": 90,
+    "source_idx": 411,
+    "lint_score": 53.88097643331256,
+    "lint_level": 3,
+    "n_chars": 1143
+  },
+  {
+    "row_index": 91,
+    "source_idx": 246,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 9
+  },
+  {
+    "row_index": 92,
+    "source_idx": 115,
+    "lint_score": 66.7246366946109,
+    "lint_level": 4,
+    "n_chars": 507
+  },
+  {
+    "row_index": 93,
+    "source_idx": 1107,
+    "lint_score": 62.12882622585343,
+    "lint_level": 4,
+    "n_chars": 232
+  },
+  {
+    "row_index": 94,
+    "source_idx": 930,
+    "lint_score": 44.17956868909059,
+    "lint_level": 2,
+    "n_chars": 213
+  },
+  {
+    "row_index": 95,
+    "source_idx": 116,
+    "lint_score": 31.22113510392056,
+    "lint_level": 1,
+    "n_chars": 205
+  },
+  {
+    "row_index": 96,
+    "source_idx": 467,
+    "lint_score": 57.825091717546584,
+    "lint_level": 3,
+    "n_chars": 954
+  },
+  {
+    "row_index": 97,
+    "source_idx": 1228,
+    "lint_score": 48.892127164388135,
+    "lint_level": 3,
+    "n_chars": 372
+  },
+  {
+    "row_index": 98,
+    "source_idx": 542,
+    "lint_score": 52.75164665344908,
+    "lint_level": 3,
+    "n_chars": 833
+  },
+  {
+    "row_index": 99,
+    "source_idx": 1440,
+    "lint_score": 33.720594469799366,
+    "lint_level": 1,
+    "n_chars": 179
+  },
+  {
+    "row_index": 100,
+    "source_idx": 23,
+    "lint_score": 42.344000539600074,
+    "lint_level": 2,
+    "n_chars": 149
+  },
+  {
+    "row_index": 101,
+    "source_idx": 60,
+    "lint_score": 62.04563466600882,
+    "lint_level": 4,
+    "n_chars": 2283
+  },
+  {
+    "row_index": 102,
+    "source_idx": 1349,
+    "lint_score": 44.93312641869187,
+    "lint_level": 2,
+    "n_chars": 258
+  },
+  {
+    "row_index": 103,
+    "source_idx": 1040,
+    "lint_score": 57.41816161291623,
+    "lint_level": 3,
+    "n_chars": 106
+  },
+  {
+    "row_index": 104,
+    "source_idx": 173,
+    "lint_score": 50.22604533891885,
+    "lint_level": 3,
+    "n_chars": 156
+  },
+  {
+    "row_index": 105,
+    "source_idx": 726,
+    "lint_score": 68.89541024424588,
+    "lint_level": 4,
+    "n_chars": 386
+  },
+  {
+    "row_index": 106,
+    "source_idx": 1062,
+    "lint_score": 62.75305645326662,
+    "lint_level": 4,
+    "n_chars": 367
+  },
+  {
+    "row_index": 107,
+    "source_idx": 765,
+    "lint_score": 50.725149917220534,
+    "lint_level": 3,
+    "n_chars": 294
+  },
+  {
+    "row_index": 108,
+    "source_idx": 1162,
+    "lint_score": 66.55696981540831,
+    "lint_level": 4,
+    "n_chars": 123
+  },
+  {
+    "row_index": 109,
+    "source_idx": 1060,
+    "lint_score": 60.910283657592764,
+    "lint_level": 4,
+    "n_chars": 242
+  },
+  {
+    "row_index": 110,
+    "source_idx": 210,
+    "lint_score": 22.112857262049445,
+    "lint_level": 1,
+    "n_chars": 172
+  },
+  {
+    "row_index": 111,
+    "source_idx": 1139,
+    "lint_score": 59.141464453430615,
+    "lint_level": 4,
+    "n_chars": 231
+  },
+  {
+    "row_index": 112,
+    "source_idx": 462,
+    "lint_score": 44.37726242472631,
+    "lint_level": 2,
+    "n_chars": 104
+  },
+  {
+    "row_index": 113,
+    "source_idx": 901,
+    "lint_score": 44.35432780000252,
+    "lint_level": 2,
+    "n_chars": 376
+  },
+  {
+    "row_index": 114,
+    "source_idx": 259,
+    "lint_score": 52.62220194964132,
+    "lint_level": 3,
+    "n_chars": 323
+  },
+  {
+    "row_index": 115,
+    "source_idx": 36,
+    "lint_score": 71.43211829122451,
+    "lint_level": 4,
+    "n_chars": 526
+  },
+  {
+    "row_index": 116,
+    "source_idx": 1220,
+    "lint_score": 47.44756491647252,
+    "lint_level": 3,
+    "n_chars": 156
+  },
+  {
+    "row_index": 117,
+    "source_idx": 132,
+    "lint_score": 55.27137139279298,
+    "lint_level": 3,
+    "n_chars": 513
+  },
+  {
+    "row_index": 118,
+    "source_idx": 692,
+    "lint_score": 50.43842289121679,
+    "lint_level": 3,
+    "n_chars": 180
+  },
+  {
+    "row_index": 119,
+    "source_idx": 510,
+    "lint_score": 40.19914150233877,
+    "lint_level": 2,
+    "n_chars": 124
+  },
+  {
+    "row_index": 120,
+    "source_idx": 1155,
+    "lint_score": 60.592320176653665,
+    "lint_level": 4,
+    "n_chars": 270
+  },
+  {
+    "row_index": 121,
+    "source_idx": 403,
+    "lint_score": 60.23264357927446,
+    "lint_level": 4,
+    "n_chars": 924
+  },
+  {
+    "row_index": 122,
+    "source_idx": 711,
+    "lint_score": 56.944129080547825,
+    "lint_level": 3,
+    "n_chars": 229
+  },
+  {
+    "row_index": 123,
+    "source_idx": 963,
+    "lint_score": 65.89610777558028,
+    "lint_level": 4,
+    "n_chars": 176
+  },
+  {
+    "row_index": 124,
+    "source_idx": 1176,
+    "lint_score": 51.62732690584141,
+    "lint_level": 3,
+    "n_chars": 99
+  },
+  {
+    "row_index": 125,
+    "source_idx": 1086,
+    "lint_score": 45.32183355597844,
+    "lint_level": 2,
+    "n_chars": 176
+  },
+  {
+    "row_index": 126,
+    "source_idx": 835,
+    "lint_score": 51.464978278533934,
+    "lint_level": 3,
+    "n_chars": 349
+  },
+  {
+    "row_index": 127,
+    "source_idx": 337,
+    "lint_score": 52.21552798065307,
+    "lint_level": 3,
+    "n_chars": 191
+  },
+  {
+    "row_index": 128,
+    "source_idx": 139,
+    "lint_score": 90.70560012704244,
+    "lint_level": 4,
+    "n_chars": 717
+  },
+  {
+    "row_index": 129,
+    "source_idx": 928,
+    "lint_score": 59.094854631937416,
+    "lint_level": 4,
+    "n_chars": 277
+  },
+  {
+    "row_index": 130,
+    "source_idx": 1317,
+    "lint_score": 54.28034264758651,
+    "lint_level": 3,
+    "n_chars": 507
+  },
+  {
+    "row_index": 131,
+    "source_idx": 700,
+    "lint_score": 36.34887368482887,
+    "lint_level": 2,
+    "n_chars": 375
+  },
+  {
+    "row_index": 132,
+    "source_idx": 606,
+    "lint_score": 62.26700172486705,
+    "lint_level": 4,
+    "n_chars": 210
+  },
+  {
+    "row_index": 133,
+    "source_idx": 1006,
+    "lint_score": 33.03990350938926,
+    "lint_level": 1,
+    "n_chars": 179
+  },
+  {
+    "row_index": 134,
+    "source_idx": 303,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 18
+  },
+  {
+    "row_index": 135,
+    "source_idx": 645,
+    "lint_score": 45.07325297115401,
+    "lint_level": 2,
+    "n_chars": 136
+  },
+  {
+    "row_index": 136,
+    "source_idx": 841,
+    "lint_score": 63.080018608210594,
+    "lint_level": 4,
+    "n_chars": 389
+  },
+  {
+    "row_index": 137,
+    "source_idx": 761,
+    "lint_score": 49.71762021080066,
+    "lint_level": 3,
+    "n_chars": 322
+  },
+  {
+    "row_index": 138,
+    "source_idx": 702,
+    "lint_score": 53.749773109859774,
+    "lint_level": 3,
+    "n_chars": 176
+  },
+  {
+    "row_index": 139,
+    "source_idx": 821,
+    "lint_score": 59.83801148983987,
+    "lint_level": 4,
+    "n_chars": 258
+  },
+  {
+    "row_index": 140,
+    "source_idx": 331,
+    "lint_score": 37.348837201451914,
+    "lint_level": 2,
+    "n_chars": 165
+  },
+  {
+    "row_index": 141,
+    "source_idx": 1374,
+    "lint_score": 60.520395407864314,
+    "lint_level": 4,
+    "n_chars": 157
+  },
+  {
+    "row_index": 142,
+    "source_idx": 427,
+    "lint_score": 49.9325168369209,
+    "lint_level": 3,
+    "n_chars": 927
+  },
+  {
+    "row_index": 143,
+    "source_idx": 728,
+    "lint_score": 54.17772149929653,
+    "lint_level": 3,
+    "n_chars": 449
+  },
+  {
+    "row_index": 144,
+    "source_idx": 631,
+    "lint_score": 51.04687209058121,
+    "lint_level": 3,
+    "n_chars": 167
+  },
+  {
+    "row_index": 145,
+    "source_idx": 947,
+    "lint_score": 67.46138376237806,
+    "lint_level": 4,
+    "n_chars": 104
+  },
+  {
+    "row_index": 146,
+    "source_idx": 634,
+    "lint_score": 56.95870132550422,
+    "lint_level": 3,
+    "n_chars": 275
+  },
+  {
+    "row_index": 147,
+    "source_idx": 261,
+    "lint_score": 59.95360418198643,
+    "lint_level": 4,
+    "n_chars": 702
+  },
+  {
+    "row_index": 148,
+    "source_idx": 1211,
+    "lint_score": 28.56263697198372,
+    "lint_level": 1,
+    "n_chars": 47
+  },
+  {
+    "row_index": 149,
+    "source_idx": 1338,
+    "lint_score": 65.89345738958869,
+    "lint_level": 4,
+    "n_chars": 217
+  },
+  {
+    "row_index": 150,
+    "source_idx": 667,
+    "lint_score": 51.63681705797902,
+    "lint_level": 3,
+    "n_chars": 215
+  },
+  {
+    "row_index": 151,
+    "source_idx": 770,
+    "lint_score": 54.20142500655831,
+    "lint_level": 3,
+    "n_chars": 930
+  },
+  {
+    "row_index": 152,
+    "source_idx": 1224,
+    "lint_score": 48.928247641618654,
+    "lint_level": 3,
+    "n_chars": 469
+  },
+  {
+    "row_index": 153,
+    "source_idx": 111,
+    "lint_score": 60.224193070759725,
+    "lint_level": 4,
+    "n_chars": 517
+  },
+  {
+    "row_index": 154,
+    "source_idx": 1084,
+    "lint_score": 51.08236694675089,
+    "lint_level": 3,
+    "n_chars": 368
+  },
+  {
+    "row_index": 155,
+    "source_idx": 1272,
+    "lint_score": 52.03831642770161,
+    "lint_level": 3,
+    "n_chars": 231
+  },
+  {
+    "row_index": 156,
+    "source_idx": 1485,
+    "lint_score": 38.15403654883362,
+    "lint_level": 2,
+    "n_chars": 267
+  },
+  {
+    "row_index": 157,
+    "source_idx": 603,
+    "lint_score": 41.27459914401874,
+    "lint_level": 2,
+    "n_chars": 56
+  },
+  {
+    "row_index": 158,
+    "source_idx": 607,
+    "lint_score": 51.11502339734138,
+    "lint_level": 3,
+    "n_chars": 173
+  },
+  {
+    "row_index": 159,
+    "source_idx": 306,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 234
+  },
+  {
+    "row_index": 160,
+    "source_idx": 503,
+    "lint_score": 60.40724019986916,
+    "lint_level": 4,
+    "n_chars": 249
+  },
+  {
+    "row_index": 161,
+    "source_idx": 583,
+    "lint_score": 54.608059701299716,
+    "lint_level": 3,
+    "n_chars": 75
+  },
+  {
+    "row_index": 162,
+    "source_idx": 1135,
+    "lint_score": 67.0666742119428,
+    "lint_level": 4,
+    "n_chars": 593
+  },
+  {
+    "row_index": 163,
+    "source_idx": 1446,
+    "lint_score": 52.61713282896166,
+    "lint_level": 3,
+    "n_chars": 170
+  },
+  {
+    "row_index": 164,
+    "source_idx": 1412,
+    "lint_score": 57.69524978693513,
+    "lint_level": 3,
+    "n_chars": 323
+  },
+  {
+    "row_index": 165,
+    "source_idx": 717,
+    "lint_score": 58.65826338020306,
+    "lint_level": 4,
+    "n_chars": 95
+  },
+  {
+    "row_index": 166,
+    "source_idx": 991,
+    "lint_score": 53.053401340558665,
+    "lint_level": 3,
+    "n_chars": 125
+  },
+  {
+    "row_index": 167,
+    "source_idx": 1462,
+    "lint_score": 68.35270832516332,
+    "lint_level": 4,
+    "n_chars": 276
+  },
+  {
+    "row_index": 168,
+    "source_idx": 1149,
+    "lint_score": 59.48401089181707,
+    "lint_level": 4,
+    "n_chars": 1117
+  },
+  {
+    "row_index": 169,
+    "source_idx": 576,
+    "lint_score": 72.09962803301244,
+    "lint_level": 4,
+    "n_chars": 630
+  },
+  {
+    "row_index": 170,
+    "source_idx": 1348,
+    "lint_score": 46.010261211793264,
+    "lint_level": 3,
+    "n_chars": 293
+  },
+  {
+    "row_index": 171,
+    "source_idx": 382,
+    "lint_score": 60.17497784730586,
+    "lint_level": 4,
+    "n_chars": 732
+  },
+  {
+    "row_index": 172,
+    "source_idx": 1396,
+    "lint_score": 61.17756621275106,
+    "lint_level": 4,
+    "n_chars": 119
+  },
+  {
+    "row_index": 173,
+    "source_idx": 535,
+    "lint_score": 54.17978366783731,
+    "lint_level": 3,
+    "n_chars": 209
+  },
+  {
+    "row_index": 174,
+    "source_idx": 1500,
+    "lint_score": 43.35413143586535,
+    "lint_level": 2,
+    "n_chars": 301
+  },
+  {
+    "row_index": 175,
+    "source_idx": 67,
+    "lint_score": 100.0,
+    "lint_level": 4,
+    "n_chars": 239
+  },
+  {
+    "row_index": 176,
+    "source_idx": 996,
+    "lint_score": 57.99447340967202,
+    "lint_level": 3,
+    "n_chars": 853
+  },
+  {
+    "row_index": 177,
+    "source_idx": 379,
+    "lint_score": 51.73664733149149,
+    "lint_level": 3,
+    "n_chars": 475
+  },
+  {
+    "row_index": 178,
+    "source_idx": 1051,
+    "lint_score": 55.30628511483325,
+    "lint_level": 3,
+    "n_chars": 240
+  },
+  {
+    "row_index": 179,
+    "source_idx": 1309,
+    "lint_score": 51.39976657822754,
+    "lint_level": 3,
+    "n_chars": 705
+  },
+  {
+    "row_index": 180,
+    "source_idx": 169,
+    "lint_score": 60.374696995671215,
+    "lint_level": 4,
+    "n_chars": 281
+  },
+  {
+    "row_index": 181,
+    "source_idx": 1410,
+    "lint_score": 45.89795845483341,
+    "lint_level": 2,
+    "n_chars": 307
+  },
+  {
+    "row_index": 182,
+    "source_idx": 257,
+    "lint_score": 59.95360418198643,
+    "lint_level": 4,
+    "n_chars": 702
+  },
+  {
+    "row_index": 183,
+    "source_idx": 380,
+    "lint_score": 48.27068681214341,
+    "lint_level": 3,
+    "n_chars": 375
+  },
+  {
+    "row_index": 184,
+    "source_idx": 827,
+    "lint_score": 49.85343340936953,
+    "lint_level": 3,
+    "n_chars": 516
+  },
+  {
+    "row_index": 185,
+    "source_idx": 1320,
+    "lint_score": 57.71973266266763,
+    "lint_level": 3,
+    "n_chars": 384
+  },
+  {
+    "row_index": 186,
+    "source_idx": 1031,
+    "lint_score": 51.49120702461131,
+    "lint_level": 3,
+    "n_chars": 205
+  },
+  {
+    "row_index": 187,
+    "source_idx": 1244,
+    "lint_score": 41.38425974676993,
+    "lint_level": 2,
+    "n_chars": 181
+  },
+  {
+    "row_index": 188,
+    "source_idx": 9,
+    "lint_score": 45.203556630293846,
+    "lint_level": 2,
+    "n_chars": 166
+  },
+  {
+    "row_index": 189,
+    "source_idx": 1431,
+    "lint_score": 51.95075423523851,
+    "lint_level": 3,
+    "n_chars": 530
+  },
+  {
+    "row_index": 190,
+    "source_idx": 806,
+    "lint_score": 59.66192970360237,
+    "lint_level": 4,
+    "n_chars": 436
+  },
+  {
+    "row_index": 191,
+    "source_idx": 932,
+    "lint_score": 43.94674523414111,
+    "lint_level": 2,
+    "n_chars": 98
+  },
+  {
+    "row_index": 192,
+    "source_idx": 524,
+    "lint_score": 44.39024991167343,
+    "lint_level": 2,
+    "n_chars": 88
+  },
+  {
+    "row_index": 193,
+    "source_idx": 475,
+    "lint_score": 50.743205812950364,
+    "lint_level": 3,
+    "n_chars": 673
+  },
+  {
+    "row_index": 194,
+    "source_idx": 1372,
+    "lint_score": 44.67140528122169,
+    "lint_level": 2,
+    "n_chars": 81
+  },
+  {
+    "row_index": 195,
+    "source_idx": 444,
+    "lint_score": null,
+    "lint_level": null,
+    "n_chars": 144
+  },
+  {
+    "row_index": 196,
+    "source_idx": 721,
+    "lint_score": 65.93198020914912,
+    "lint_level": 4,
+    "n_chars": 336
+  },
+  {
+    "row_index": 197,
+    "source_idx": 1554,
+    "lint_score": 64.92530370894534,
+    "lint_level": 4,
+    "n_chars": 804
+  },
+  {
+    "row_index": 198,
+    "source_idx": 201,
+    "lint_score": 55.46200854752422,
+    "lint_level": 3,
+    "n_chars": 246
+  },
+  {
+    "row_index": 199,
+    "source_idx": 1144,
+    "lint_score": 56.00222094621192,
+    "lint_level": 3,
+    "n_chars": 216
+  },
+  {
+    "row_index": 200,
+    "source_idx": 608,
+    "lint_score": 65.92716525826056,
+    "lint_level": 4,
+    "n_chars": 320
+  },
+  {
+    "row_index": 201,
+    "source_idx": 255,
+    "lint_score": 51.572790448806835,
+    "lint_level": 3,
+    "n_chars": 1221
+  },
+  {
+    "row_index": 202,
+    "source_idx": 404,
+    "lint_score": 49.5418762298733,
+    "lint_level": 3,
+    "n_chars": 271
+  },
+  {
+    "row_index": 203,
+    "source_idx": 253,
+    "lint_score": 56.385649085171444,
+    "lint_level": 3,
+    "n_chars": 213
+  },
+  {
+    "row_index": 204,
+    "source_idx": 640,
+    "lint_score": 42.37539221483043,
+    "lint_level": 2,
+    "n_chars": 470
+  },
+  {
+    "row_index": 205,
+    "source_idx": 1534,
+    "lint_score": 26.68369996028649,
+    "lint_level": 1,
+    "n_chars": 70
+  },
+  {
+    "row_index": 206,
+    "source_idx": 1033,
+    "lint_score": 49.08381978859492,
+    "lint_level": 3,
+    "n_chars": 243
+  },
+  {
+    "row_index": 207,
+    "source_idx": 289,
+    "lint_score": 53.64371477160079,
+    "lint_level": 3,
+    "n_chars": 961
+  },
+  {
+    "row_index": 208,
+    "source_idx": 95,
+    "lint_score": 45.203556630293846,
+    "lint_level": 2,
+    "n_chars": 166
+  },
+  {
+    "row_index": 209,
+    "source_idx": 1183,
+    "lint_score": 29.272471946068563,
+    "lint_level": 1,
+    "n_chars": 90
+  },
+  {
+    "row_index": 210,
+    "source_idx": 1447,
+    "lint_score": 70.53503170688803,
+    "lint_level": 4,
+    "n_chars": 371
+  },
+  {
+    "row_index": 211,
+    "source_idx": 1515,
+    "lint_score": 54.655406549271056,
+    "lint_level": 3,
+    "n_chars": 328
+  },
+  {
+    "row_index": 212,
+    "source_idx": 1017,
+    "lint_score": 53.42326453082809,
+    "lint_level": 3,
+    "n_chars": 251
+  },
+  {
+    "row_index": 213,
+    "source_idx": 1192,
+    "lint_score": 45.954340663094406,
+    "lint_level": 2,
+    "n_chars": 289
+  },
+  {
+    "row_index": 214,
+    "source_idx": 1226,
+    "lint_score": 39.008237003095466,
+    "lint_level": 2,
+    "n_chars": 228
+  },
+  {
+    "row_index": 215,
+    "source_idx": 577,
+    "lint_score": 43.96213911003693,
+    "lint_level": 2,
+    "n_chars": 187
+  },
+  {
+    "row_index": 216,
+    "source_idx": 229,
+    "lint_score": 70.5521816229784,
+    "lint_level": 4,
+    "n_chars": 454
+  },
+  {
+    "row_index": 217,
+    "source_idx": 1256,
+    "lint_score": 49.299134068046264,
+    "lint_level": 3,
+    "n_chars": 85
+  },
+  {
+    "row_index": 218,
+    "source_idx": 762,
+    "lint_score": 54.877639906805506,
+    "lint_level": 3,
+    "n_chars": 375
+  },
+  {
+    "row_index": 219,
+    "source_idx": 297,
+    "lint_score": 58.64287907772463,
+    "lint_level": 4,
+    "n_chars": 757
+  },
+  {
+    "row_index": 220,
+    "source_idx": 324,
+    "lint_score": 56.31222438706797,
+    "lint_level": 3,
+    "n_chars": 314
+  },
+  {
+    "row_index": 221,
+    "source_idx": 868,
+    "lint_score": 34.208686298567045,
+    "lint_level": 2,
+    "n_chars": 391
+  },
+  {
+    "row_index": 222,
+    "source_idx": 472,
+    "lint_score": 34.94192033689502,
+    "lint_level": 2,
+    "n_chars": 61
+  },
+  {
+    "row_index": 223,
+    "source_idx": 644,
+    "lint_score": 32.83400760498,
+    "lint_level": 1,
+    "n_chars": 110
+  },
+  {
+    "row_index": 224,
+    "source_idx": 396,
+    "lint_score": 63.163411563203056,
+    "lint_level": 4,
+    "n_chars": 840
+  },
+  {
+    "row_index": 225,
+    "source_idx": 1373,
+    "lint_score": 46.85044227804607,
+    "lint_level": 3,
+    "n_chars": 98
+  },
+  {
+    "row_index": 226,
+    "source_idx": 1519,
+    "lint_score": 50.75301470550244,
+    "lint_level": 3,
+    "n_chars": 431
+  },
+  {
+    "row_index": 227,
+    "source_idx": 71,
+    "lint_score": 47.855726065039086,
+    "lint_level": 3,
+    "n_chars": 217
+  },
+  {
+    "row_index": 228,
+    "source_idx": 742,
+    "lint_score": 53.2270758053853,
+    "lint_level": 3,
+    "n_chars": 112
+  },
+  {
+    "row_index": 229,
+    "source_idx": 1501,
+    "lint_score": 58.95572013547424,
+    "lint_level": 4,
+    "n_chars": 182
+  },
+  {
+    "row_index": 230,
+    "source_idx": 1059,
+    "lint_score": 40.804235705040895,
+    "lint_level": 2,
+    "n_chars": 113
+  },
+  {
+    "row_index": 231,
+    "source_idx": 355,
+    "lint_score": 61.54364252916939,
+    "lint_level": 4,
+    "n_chars": 700
+  },
+  {
+    "row_index": 232,
+    "source_idx": 792,
+    "lint_score": 46.356680942209245,
+    "lint_level": 3,
+    "n_chars": 87
+  },
+  {
+    "row_index": 233,
+    "source_idx": 107,
+    "lint_score": 62.33637936446137,
+    "lint_level": 4,
+    "n_chars": 774
+  },
+  {
+    "row_index": 234,
+    "source_idx": 133,
+    "lint_score": 59.14900028436152,
+    "lint_level": 4,
+    "n_chars": 138
+  }
+]

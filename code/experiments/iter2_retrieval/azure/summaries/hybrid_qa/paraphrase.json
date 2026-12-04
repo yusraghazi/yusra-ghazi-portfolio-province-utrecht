@@ -1,0 +1,12 @@
+{
+  "platform": "azure",
+  "strategy": "hybrid_qa",
+  "query_type": "paraphrase",
+  "n_queries": 66,
+  "hr_at_1": 0.7121212121212122,
+  "avg_context_tokens_at_1": 164.5151515151515,
+  "hr_at_3": 0.8484848484848485,
+  "avg_context_tokens_at_3": 465.3787878787879,
+  "hr_at_5": 0.8787878787878788,
+  "avg_context_tokens_at_5": 742.6060606060606
+}

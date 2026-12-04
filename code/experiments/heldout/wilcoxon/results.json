@@ -1,0 +1,147 @@
+{
+  "created_at": "2026-09-30T23:15:53+00:00",
+  "experiment_dir": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/rag",
+  "direct_dir": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/direct_gpt4o",
+  "comparison": "rag_one_shot_vs_direct",
+  "difference_definition": "rag_score_minus_direct_score",
+  "test": {
+    "name": "Wilcoxon signed-rank test",
+    "paired_on": "source_idx",
+    "alternative": "two-sided",
+    "zero_method": "wilcox",
+    "method": "asymptotic",
+    "continuity_correction": false,
+    "tie_handling": "average ranks; asymptotic variance adjusted by SciPy",
+    "difference_rounding_decimals": 12,
+    "alpha": 0.05,
+    "multiplicity_correction": null,
+    "sources": [
+      "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signrank.htm",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html"
+    ]
+  },
+  "software": {
+    "python": "3.11.15",
+    "numpy": "1.26.4",
+    "scipy": "1.17.0"
+  },
+  "script": {
+    "path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/rag/heldout/run_direct_baseline.py",
+    "sha256": "22505990fd12553fd30913c97a74262976b51ceeda9730c13e8914539f650e9d"
+  },
+  "results": {
+    "exact": {
+      "bertscore_f1_labse": {
+        "status": "ok",
+        "paired_on": "source_idx",
+        "n_available_rag": 235,
+        "n_available_direct": 235,
+        "n_valid_pairs": 235,
+        "n_excluded_pairs": 0,
+        "n_zero_differences_omitted": 0,
+        "rag_mean": 0.9097340057916811,
+        "rag_median": 0.9324780320401572,
+        "direct_mean": 0.6787886118551949,
+        "direct_median": 0.6943046606373943,
+        "mean_difference_rag_minus_direct": 0.23094539393647234,
+        "median_difference_rag_minus_direct": 0.218747465204,
+        "wilcoxon_statistic_w": 5.0,
+        "p_value_two_sided": 2.8206124184512415e-40,
+        "alpha": 0.05,
+        "significant_unadjusted": true,
+        "excluded_pairs": [],
+        "rag_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/rag/exact/scores.json",
+        "direct_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/direct_gpt4o/exact/scores.json"
+      },
+      "lint_ii": {
+        "status": "ok",
+        "paired_on": "source_idx",
+        "n_available_rag": 235,
+        "n_available_direct": 235,
+        "n_valid_pairs": 231,
+        "n_excluded_pairs": 4,
+        "n_zero_differences_omitted": 0,
+        "rag_mean": 48.10131955485654,
+        "rag_median": 48.39181371735849,
+        "direct_mean": 42.55126633282764,
+        "direct_median": 42.239017980354085,
+        "mean_difference_rag_minus_direct": 5.550053222028888,
+        "median_difference_rag_minus_direct": 4.88396788249,
+        "wilcoxon_statistic_w": 5115.0,
+        "p_value_two_sided": 3.756706666671329e-16,
+        "alpha": 0.05,
+        "significant_unadjusted": true,
+        "excluded_pairs": [
+          {
+            "source_idx": 303,
+            "rag_score_available": false,
+            "direct_score_available": true
+          },
+          {
+            "source_idx": 444,
+            "rag_score_available": false,
+            "direct_score_available": true
+          },
+          {
+            "source_idx": 1404,
+            "rag_score_available": false,
+            "direct_score_available": true
+          },
+          {
+            "source_idx": 1460,
+            "rag_score_available": false,
+            "direct_score_available": true
+          }
+        ],
+        "rag_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/rag/exact/scores.json",
+        "direct_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/direct_gpt4o/exact/scores.json"
+      }
+    },
+    "paraphrase": {
+      "bertscore_f1_labse": {
+        "status": "ok",
+        "paired_on": "source_idx",
+        "n_available_rag": 235,
+        "n_available_direct": 235,
+        "n_valid_pairs": 235,
+        "n_excluded_pairs": 0,
+        "n_zero_differences_omitted": 0,
+        "rag_mean": 0.8444628395157394,
+        "rag_median": 0.8751671365672866,
+        "direct_mean": 0.6664014934259395,
+        "direct_median": 0.6811453953210233,
+        "mean_difference_rag_minus_direct": 0.17806134608982127,
+        "median_difference_rag_minus_direct": 0.180234284399,
+        "wilcoxon_statistic_w": 611.0,
+        "p_value_two_sided": 5.593743028002808e-37,
+        "alpha": 0.05,
+        "significant_unadjusted": true,
+        "excluded_pairs": [],
+        "rag_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/rag/paraphrase/scores.json",
+        "direct_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/direct_gpt4o/paraphrase/scores.json"
+      },
+      "lint_ii": {
+        "status": "ok",
+        "paired_on": "source_idx",
+        "n_available_rag": 235,
+        "n_available_direct": 235,
+        "n_valid_pairs": 235,
+        "n_excluded_pairs": 0,
+        "n_zero_differences_omitted": 0,
+        "rag_mean": 46.27295858508497,
+        "rag_median": 46.31757548153803,
+        "direct_mean": 38.62549439313986,
+        "direct_median": 37.750303493192696,
+        "mean_difference_rag_minus_direct": 7.647464191945141,
+        "median_difference_rag_minus_direct": 8.058100035031,
+        "wilcoxon_statistic_w": 3730.0,
+        "p_value_two_sided": 2.6103978213910957e-22,
+        "alpha": 0.05,
+        "significant_unadjusted": true,
+        "excluded_pairs": [],
+        "rag_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/rag/paraphrase/scores.json",
+        "direct_path": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/heldout/direct_gpt4o/paraphrase/scores.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "k_values": [
+    1,
+    3,
+    5
+  ],
+  "corpus_csv": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/eda/processed/windenergie_cleaned.csv",
+  "validation_csv": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/eda/processed/windenergie_validation.csv",
+  "concat_cache": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/iter1_embeddings/quality_check_cache/azure_small/corpus.jsonl",
+  "query_cache": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/iter1_embeddings/quality_check_cache/azure_small/queries.json",
+  "n_corpus": 1561,
+  "n_queries_exact": 66,
+  "n_queries_paraphrase": 66,
+  "embed_elapsed_s": 71.0,
+  "protocol": {
+    "index": "FAISS IndexFlatIP",
+    "retrieval": "dense-only",
+    "hit_detection": "source_idx via corpus row mapping",
+    "qa_separate_hit": "unique source_idx at k",
+    "concat_and_queries": "reused thesis azure_small cache",
+    "new_embeddings": "question-only and answer-only via Azure .env"
+  },
+  "models": {
+    "qa_concat": {
+      "label": "text-embedding-3-small Q+A concat",
+      "params": "API",
+      "hit_rate_exact": {
+        "1": 0.9696969696969697,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.7272727272727273,
+        "3": 0.7727272727272727,
+        "5": 0.8333333333333334
+      },
+      "corpus_dim": 1536,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "question_only": {
+      "label": "text-embedding-3-small question only",
+      "params": "API",
+      "hit_rate_exact": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.7272727272727273,
+        "3": 0.8787878787878788,
+        "5": 0.8787878787878788
+      },
+      "corpus_dim": 1536,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "answer_only": {
+      "label": "text-embedding-3-small answer only",
+      "params": "API",
+      "hit_rate_exact": {
+        "1": 0.3939393939393939,
+        "3": 0.48484848484848486,
+        "5": 0.5757575757575758
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.2878787878787879,
+        "3": 0.4696969696969697,
+        "5": 0.5
+      },
+      "corpus_dim": 1536,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.1,
+      "status": "ok"
+    },
+    "qa_separate": {
+      "label": "text-embedding-3-small Q and A separate",
+      "params": "API",
+      "hit_rate_exact": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.7272727272727273,
+        "3": 0.8787878787878788,
+        "5": 0.8939393939393939
+      },
+      "corpus_dim": 1536,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 0.2,
+      "status": "ok"
+    }
+  }
+}

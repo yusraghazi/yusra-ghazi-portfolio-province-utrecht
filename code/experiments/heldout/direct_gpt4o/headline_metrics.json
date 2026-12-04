@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-09-30T23:15:52+00:00",
+  "n": 235,
+  "paired_on": "source_idx",
+  "retrieval": false,
+  "direct": {
+    "exact": {
+      "answer_relevancy_mean": 0.4749243526751136,
+      "answer_relevancy_n_noncommittal_zeros": 62,
+      "answer_relevancy_mean_excluding_noncommittal_zeros": 0.6451284559459636,
+      "bertscore_labse": 0.6787886118551949,
+      "lint_ii": 42.66160869905139,
+      "generator_latency_ms_mean": 2103.868085106383,
+      "output_tokens_mean": 94.17872340425532
+    },
+    "paraphrase": {
+      "answer_relevancy_mean": 0.49817908718174475,
+      "answer_relevancy_n_noncommittal_zeros": 53,
+      "answer_relevancy_mean_excluding_noncommittal_zeros": 0.6432532169654396,
+      "bertscore_labse": 0.6664014934259396,
+      "lint_ii": 38.62549439313986,
+      "generator_latency_ms_mean": 2118.3617021276596,
+      "output_tokens_mean": 91.2
+    }
+  }
+}

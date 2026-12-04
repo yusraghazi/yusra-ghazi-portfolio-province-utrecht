@@ -1,0 +1,176 @@
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# VSCode
+.vscode
+*/.vscode/*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+code/.DS_Store
+code/eda/.DS_Store
+.DS_Store
+/code/rag/artifacts
+
+# Lokale archive (geen paper-runs)
+code/archive/
+
+
+
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+node_modules/
+dist/
+.ipynb_checkpoints/
+
+archive1/
+
+code/experiments/iter1_embeddings/models/jina_v4_embeddings.json
+code/experiments/iter1_embeddings/representation/jina_q_vs_a/vectors.json
+code/experiments/iter1_embeddings/representation/openai_q_vs_a/vectors.json
+
+## Gitignore voor de provincie om data te beschermen
+# Dataset: letterlijke vragen en antwoorden
+code/eda/Windenergie_Vragen_en_antwoorden.csv
+code/eda/processed/*.csv
+
+# Notebook: passages staan in de opgeslagen output
+code/eda/windenergie_eda.ipynb
+
+# Experimentoutput met de tekst erin
+code/experiments/**/answers.json
+code/experiments/**/scores.json
+code/experiments/**/retrieval/**/*.jsonl
+code/experiments/**/queries.json
+code/experiments/**/corpus.jsonl
+code/experiments/**/vectors.json
+code/experiments/iter5_simplification/examples/five_examples_per_condition.json
+code/experiments/heldout/keyword/keyword_exact_rows.json
+code/experiments/heldout/keyword/keyword_para_rows.json
+
+# Oudere schoolrapporten; alleen Thesis_graduation_okt.pdf blijft
+rapport/report-aug-100-yusra-ckab.pdf
+rapport/research-plan-graduation.pdf
+rapport/thesis-70-yusra.pdf
+rapport/Thesis_presentatie_Yusra_el_Ghazi_v2.pptx
+
+# README van school; code/README.md voor de provincie blijft
+/README.md

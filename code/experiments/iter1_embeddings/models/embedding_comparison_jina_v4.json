@@ -1,0 +1,40 @@
+{
+  "k_values": [
+    1,
+    3,
+    5
+  ],
+  "corpus_csv": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/eda/processed/windenergie_cleaned.csv",
+  "validation_csv": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/eda/processed/windenergie_validation.csv",
+  "n_corpus": 1561,
+  "n_queries_exact": 66,
+  "n_queries_paraphrase": 66,
+  "protocol": {
+    "index": "FAISS IndexFlatIP",
+    "retrieval": "dense-only",
+    "hit_detection": "source_idx via corpus row mapping",
+    "vector_source": "/Users/yusraghazi/yusra-ghazi-maai-portfolio-okt/code/experiments/iter1_embeddings/models/jina_v4_embeddings.json"
+  },
+  "models": {
+    "jina_v4": {
+      "label": "jina-embeddings-v4",
+      "params": "3.8B",
+      "hit_rate_exact": {
+        "1": 0.9393939393939394,
+        "3": 1.0,
+        "5": 1.0
+      },
+      "hit_rate_paraphrase": {
+        "1": 0.5909090909090909,
+        "3": 0.7424242424242424,
+        "5": 0.8333333333333334
+      },
+      "corpus_dim": 2048,
+      "n_corpus": 1561,
+      "n_queries_exact": 66,
+      "n_queries_paraphrase": 66,
+      "elapsed_s": 143.0,
+      "status": "ok"
+    }
+  }
+}

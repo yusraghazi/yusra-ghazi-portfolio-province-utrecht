@@ -1,0 +1,13 @@
+{
+  "platform": "opensearch_ef500",
+  "strategy": "dense",
+  "query_type": "exact",
+  "n_queries": 66,
+  "ef_search": 500,
+  "hr_at_1": 1.0,
+  "avg_context_tokens_at_1": 161.87878787878788,
+  "hr_at_3": 1.0,
+  "avg_context_tokens_at_3": 433.8181818181818,
+  "hr_at_5": 1.0,
+  "avg_context_tokens_at_5": 752.3636363636364
+}

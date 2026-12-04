@@ -1,0 +1,13 @@
+{
+  "platform": "opensearch_ef500",
+  "strategy": "hybrid_qa",
+  "query_type": "paraphrase",
+  "n_queries": 66,
+  "ef_search": 500,
+  "hr_at_1": 0.7121212121212122,
+  "avg_context_tokens_at_1": 157.8030303030303,
+  "hr_at_3": 0.8333333333333334,
+  "avg_context_tokens_at_3": 471.0151515151515,
+  "hr_at_5": 0.8636363636363636,
+  "avg_context_tokens_at_5": 780.0
+}

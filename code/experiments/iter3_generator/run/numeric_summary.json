@@ -1,0 +1,354 @@
+{
+  "eval_gpt4o_exact": {
+    "run_id": "eval_gpt4o_exact",
+    "generator": "gpt4o",
+    "query_type": "exact",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 1,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9621212121212122,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9717171717171718,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.3996140343530597,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.1919357011748316,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9117857746606746,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 65,
+        "n_failed": 1,
+        "average": 49.733730345802165,
+        "failure_reasons": {
+          "RuntimeError: LiNT-II result has no lint_score": 1
+        }
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.0,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 20,
+      "share_noncommittal_zeros": 0.30303030303030304,
+      "average_excluding_noncommittal_zeros": 0.573359266680477
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 0,
+      "fallback_rate": 0.0,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 0
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  },
+  "eval_gpt4o_paraphrase": {
+    "run_id": "eval_gpt4o_paraphrase",
+    "generator": "gpt4o",
+    "query_type": "paraphrase",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 0,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.7424242424242424,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8787878787878788,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8106060606060606,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9288813459268005,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.39949350443203396,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.18720429402247585,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8394899216185304,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 46.633553287717874,
+        "failure_reasons": {}
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.015151515151515152,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 20,
+      "share_noncommittal_zeros": 0.30303030303030304,
+      "average_excluding_noncommittal_zeros": 0.5731863324459617
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 1,
+      "fallback_rate": 0.015151515151515152,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 1
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  },
+  "eval_llama_exact": {
+    "run_id": "eval_llama_exact",
+    "generator": "llama",
+    "query_type": "exact",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 1,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 1.0,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9659090909090909,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9683997687586204,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.41722159971300804,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.2586885336885337,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8665515439362175,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 65,
+        "n_failed": 1,
+        "average": 53.84078338857505,
+        "failure_reasons": {
+          "RuntimeError: LiNT-II result has no lint_score": 1
+        }
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.0,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 21,
+      "share_noncommittal_zeros": 0.3181818181818182,
+      "average_excluding_noncommittal_zeros": 0.6119250129124117
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 0,
+      "fallback_rate": 0.0,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 0
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  },
+  "eval_llama_paraphrase": {
+    "run_id": "eval_llama_paraphrase",
+    "generator": "llama",
+    "query_type": "paraphrase",
+    "n_questions": 66,
+    "n_questions_with_metric_errors": 0,
+    "metrics": {
+      "hit_at_1": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.7424242424242424,
+        "failure_reasons": {}
+      },
+      "hit_at_3": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8787878787878788,
+        "failure_reasons": {}
+      },
+      "ragas_context_relevance": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.8106060606060606,
+        "failure_reasons": {}
+      },
+      "ragas_faithfulness": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.9383417508417509,
+        "failure_reasons": {}
+      },
+      "ragas_answer_relevancy": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.4284698166080355,
+        "failure_reasons": {}
+      },
+      "ragas_noise_sensitivity_relevant": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.20254954284647503,
+        "failure_reasons": {}
+      },
+      "bertscore_f1_labse": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.801341139042166,
+        "failure_reasons": {}
+      },
+      "lint_ii": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 52.17766870553252,
+        "failure_reasons": {}
+      },
+      "fallback": {
+        "n_scores": 66,
+        "n_success": 66,
+        "n_failed": 0,
+        "average": 0.0,
+        "failure_reasons": {}
+      }
+    },
+    "answer_relevancy_details": {
+      "n_success": 66,
+      "n_noncommittal_zeros": 21,
+      "share_noncommittal_zeros": 0.3181818181818182,
+      "average_excluding_noncommittal_zeros": 0.6284223976917854
+    },
+    "fallback_details": {
+      "n_success": 66,
+      "n_fallback": 0,
+      "fallback_rate": 0.0,
+      "fallback_with_hit_at_3": 0,
+      "fallback_with_miss_at_3": 0
+    },
+    "judge_model": "qwen2.5:32b",
+    "metrics_version": "v3"
+  }
+}

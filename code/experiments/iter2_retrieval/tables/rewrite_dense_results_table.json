@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "azure",
+    "strategy": "rewrite_dense",
+    "query_type": "exact",
+    "n_queries": 66,
+    "hr_at_1": 0.5303030303030303,
+    "avg_context_tokens_at_1": 182.12121212121212,
+    "hr_at_3": 0.6060606060606061,
+    "avg_context_tokens_at_3": 514.060606060606,
+    "hr_at_5": 0.6212121212121212,
+    "avg_context_tokens_at_5": 929.0757575757576
+  },
+  {
+    "platform": "azure",
+    "strategy": "rewrite_dense",
+    "query_type": "paraphrase",
+    "n_queries": 66,
+    "hr_at_1": 0.4393939393939394,
+    "avg_context_tokens_at_1": 179.8030303030303,
+    "hr_at_3": 0.5,
+    "avg_context_tokens_at_3": 559.560606060606,
+    "hr_at_5": 0.5151515151515151,
+    "avg_context_tokens_at_5": 946.0909090909091
+  }
+]

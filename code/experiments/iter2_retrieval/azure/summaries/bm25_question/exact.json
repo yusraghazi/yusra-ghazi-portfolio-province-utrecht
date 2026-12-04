@@ -1,0 +1,12 @@
+{
+  "platform": "azure",
+  "strategy": "bm25_question",
+  "query_type": "exact",
+  "n_queries": 66,
+  "hr_at_1": 1.0,
+  "avg_context_tokens_at_1": 161.87878787878788,
+  "hr_at_3": 1.0,
+  "avg_context_tokens_at_3": 468.04545454545456,
+  "hr_at_5": 1.0,
+  "avg_context_tokens_at_5": 764.4242424242424
+}
